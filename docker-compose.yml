@@ -132,7 +132,7 @@ services:
     restart: unless-stopped
 
   postgres:
-    image: postgres:15
+    image: docker.io/library/postgres:15
     container_name: kan-db
     environment:
       - POSTGRES_DB=kan_db
